@@ -42,8 +42,11 @@ The hardest part was keeping the website reusable while removing personal detail
 
 # Demo - The Link of the Project
 
+https://tanzil-alam.github.io/Birthday-Wish-master/
 
 # Image - Screenshot of the Project
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6249614d-e5b9-4e7f-96fb-9133dddd1887" />
 
 
 # Thank You
